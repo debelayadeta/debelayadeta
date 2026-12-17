@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Debela Desalegn Yadeta 👋
 
-<!--
-**debelayadeta/debelayadeta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI researcher working on **interpretable and trustworthy machine learning**: methods that reveal how models reach their outputs, and evaluations that test whether those explanations and model claims are actually correct.
 
-Here are some ideas to get you started:
+- 🔬 **Research:** explainability for predictive and diffusion models, neuro-symbolic verification of LLM answers, multilingual and low-resource NLP
+- 💼 Senior Data Scientist at Kifiya Financial Technology · part-time Lecturer at Addis Ababa University
+- 🎓 MSc in Artificial Intelligence, Addis Ababa University (2025)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+- **Afri-MCQA**: multimodal cultural QA for African languages (ACL 2026, Best Social Impact Paper)
+- **CaMMT**: culturally aware multimodal machine translation (Findings of EMNLP 2025)
+- **ProverbEval**: LLM evaluation for low-resource languages (Findings of NAACL 2025)
+- **FinEntail-SMT**: evidence-grounded verification of LLM financial answers with SMT solvers (AAAI-27 NeSy-FM Workshop)
+- **FIFA & DiffuSAGE**: attribution methods for tabular and text-to-image diffusion models (MSc thesis)
+
+### Links
+🌐 [Website](https://debelayadeta.github.io) · 📄 [OpenReview](https://openreview.net/profile?id=~Debela_Desalegn_Yadeta1)
